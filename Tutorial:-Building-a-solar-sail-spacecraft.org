@@ -7,7 +7,7 @@
 - Select the same PV panel, click "Symmetry Mode" until you get 4X symmetry. Move your mouse to the outside edge of the RCS-001S. Hit "A" or "D" to rotate the 4 panels 90 degrees. Place them on the sides of the RCS-001S. These will provide power from sunlight coming from the side as the sail tilts relative to the sunlight.
 - From the "Structural" tab, select the "TR-18D Stack Separator" and place on the bottom of the RCS-001S. Stack separators are nice because they don't stay attached to the spacecraft after separation, which reduces the mass that the solar sail needs to haul.
 - Add any other components you think are helpful, like antennas, sensors, landers, etc. The Mechanical Jeb (MechJeb plugin) is useful for reporting orbital elements and using the "Warp Helper" to time warp for a specified duration.
-- You can save this as a subassembly and add to whatever rocket stack you like.
+- Give your sail a name and save it. You can put it on top of whatever rocket stack you like.
 
 [[images/VAB.png]]
 
