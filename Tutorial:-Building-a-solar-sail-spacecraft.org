@@ -8,3 +8,7 @@
 - From the "Structural" tab, select the "TR-18D Stack Separator" and place on the bottom of the RCS-001S. Stack separators are nice because they don't stay attached to the spacecraft after separation, which reduces the mass that the solar sail needs to haul.
 - Add any other components you think are helpful, like antennas, sensors, landers, etc. The Mechanical Jeb (MechJeb plugin) is useful for reporting orbital elements and using the "Warp Helper" to time warp for a specified duration.
 - You can save this as a subassembly and add to whatever rocket stack you like.
+
+[[images/VAB.png]]
+
+/Finished solar sail spacecraft/
