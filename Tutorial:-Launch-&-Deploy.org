@@ -7,4 +7,4 @@
 6. Right click on the sail and click the "Deploy" button. Click again to stow the sail.
 7. The "Sail Controls" window will appear.
 
-*** Next: [[Tutorial: Attitude Controls]]
+*** Next: [[Tutorial: Attitude Control]]
