@@ -1,0 +1,10 @@
+1. Build a solar sail spacecraft as in: [[Tutorial: Building a solar sail spacecraft]]
+2. Mount on a suitable launch vehicle, enclosing in a payload fairing if you like.
+[[images/VAB_Mission.png]]
+3. Launch into orbit.
+4. Use the upper stage to burn to Kerbin escape. Planetary solar sailing is more difficult, and isn't well supported by the plugin yet. Time warp until you are in orbit around the sun.
+5. Complete all staging, getting rid of the upper rocket stage.
+6. Right click on the sail and click the "Deploy" button. Click again to stow the sail.
+7. The "Sail Controls" window will appear.
+
+*** Next: [[Tutorial: Attitude Controls]]
