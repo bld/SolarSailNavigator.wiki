@@ -1,4 +1,6 @@
-1. Build a solar sail spacecraft as in: [[Tutorial: Building a solar sail spacecraft]]
+*** Previous: <= [[Tutorial: Building a solar sail spacecraft]]
+
+1. Load the spacecraft you built in the previous tutorial.
 2. Mount on a suitable launch vehicle, enclosing in a payload fairing if you like.
 [[images/VAB_Mission.png]]
 3. Launch into orbit.
