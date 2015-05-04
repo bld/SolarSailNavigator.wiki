@@ -1,6 +1,6 @@
 ** Pre-compiled plugin
 
-To download and run the pre-compiled plugin, go to [[https://github.com/bld/SolarSailNavigator/releases]]. Download the file "SolarSailNavigator.zip". Unzip this file into KSP's GameData folder.
+To download and run the pre-compiled plugin, go to [[https://github.com/bld/SolarSailNavigator/releases]]. Download the file "SolarSailNavigator.zip". Unzip this file into KSP's GameData folder. This will create a folder called "SolarSailNavigator" with the plugin and solar sail part files.
 
 ** Compile and install
 
