@@ -6,8 +6,12 @@
 3. Launch into orbit.
 [[images/Launch.png]]
 4. Use the upper stage to burn to Kerbin escape. Planetary solar sailing is more difficult, and isn't well supported by the plugin yet. Time warp until you are in orbit around the sun.
+[[images/Escape.png]]
 5. Complete all staging, getting rid of the upper rocket stage.
+[[images/Separation.png]]
 6. Right click on the sail and click the "Deploy" button. Click again to stow the sail.
+[[images/Deploy.png]]
 7. The "Sail Controls" window will appear.
+[[images/Deployed.png]]
 
 *** Next: [[Tutorial: Attitude Control]]
