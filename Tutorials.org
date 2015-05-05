@@ -2,3 +2,4 @@
 *** [[Tutorial: Launch & Deploy]]
 *** [[Tutorial: Attitude control]]
 *** [[Tutorial: Preview sail trajectory]]
+*** [[Tutorial: Trajectory planning]]
