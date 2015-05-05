@@ -14,4 +14,4 @@
 7. The "Sail Controls" window will appear.
 [[images/Deployed.png]]
 
-*** Next: [[Tutorial: Attitude Control]]
+*** Next: [[Tutorial: Attitude Control]] =>
