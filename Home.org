@@ -1,4 +1,4 @@
 Welcome to the SolarSailNavigator wiki!
 
 ** [[Installation]]
-** [[Tutorial: Building a solar sail spacecraft]]
+** [[Tutorials]]
