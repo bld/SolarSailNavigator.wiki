@@ -3,6 +3,8 @@
 In this tutorial, you'll build an attitude maneuver plan to sail from your current orbit near Kerbin to an orbit that is close to Duna's. Precise orbital rendezvous isn't really possible with the plugin yet.
 
 1. Click "Set to Now" to reset the start time.
-2. Click "Add" three times, so that you have 4 attitude maneuvers. These will be executed in sequence. Their total duration in seconds is shown at the bottom. The default attitude maneuvers have 90 degree cone angle (no thrust) and 0 degree clock angle.
-3. Set the cone, clock, and days to the numbers in this example solution. Your starting orbit and the relative positions of Kerbin and Duna will be different from the example, so your final orbit should be off.
-4. Alter the "Days" of each segment to try and adjust the trajectory to get the final orbit closer to Duna's. Don't worry about actually arriving at Duna yet. The tools to help with that haven't been implemented in the plugin yet.
+2. Click "Show Preview".
+3. Click "Add" 3 times so that you have 4 attitude maneuver segments.
+4. Fill out the cone angles, clock angles, and days according to this example solution. Your final orbit won't be as close as in the example, because your initial orbit and the positions of Kerbin and Duna will be different. The angles in the example are derived from Earth-Mars trajectories of similarly performing sails.
+5. Adjust the "Days" in the different segments to try and improve the final orbit until it overlaps Duna's as well as you can. Rotate and zoom to look at different parts of the orbit.
+6. Once you are satisfied, time warp to advance along the trajectory.
