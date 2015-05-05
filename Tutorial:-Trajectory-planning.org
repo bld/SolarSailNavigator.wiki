@@ -4,4 +4,5 @@ In this tutorial, you'll build an attitude maneuver plan to sail from your curre
 
 1. Click "Set to Now" to reset the start time.
 2. Click "Add" three times, so that you have 4 attitude maneuvers. These will be executed in sequence. Their total duration in seconds is shown at the bottom. The default attitude maneuvers have 90 degree cone angle (no thrust) and 0 degree clock angle.
-3. 
+3. Set the cone, clock, and days to the numbers in this example solution. Your starting orbit and the relative positions of Kerbin and Duna will be different from the example, so your final orbit should be off.
+4. Alter the "Days" of each segment to try and adjust the trajectory to get the final orbit closer to Duna's. Don't worry about actually arriving at Duna yet. The tools to help with that haven't been implemented in the plugin yet.
