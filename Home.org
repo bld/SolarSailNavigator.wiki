@@ -4,3 +4,4 @@ Welcome to the SolarSailNavigator wiki!
 Explains the steering angles used by SolarSailNavigator.
 ** [[Installation]]
 ** [[Tutorials]]
+Build a solar spacecraft, and try out the features of the plugin on a trip from Kerbin to Duna.
