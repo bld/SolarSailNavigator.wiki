@@ -1,4 +1,6 @@
 Welcome to the SolarSailNavigator wiki!
 
+** [[Reference Frames]]
+Explains the steering angles used by SolarSailNavigator.
 ** [[Installation]]
 ** [[Tutorials]]
