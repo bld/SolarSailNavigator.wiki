@@ -1,5 +1,7 @@
 *** <= Previous: [[Tutorial: Launch & Deploy]]
 
+See [[Reference Frames]] for an explanation of the solar sail control angles, /Cone/ and /Clock/.
+
 1. Click "Set to Now" to set the start time of the sail attitude commands to the current Universal Time (UT).
 2. Rotate the view (hold the right mouse button) until you are looking through the sail at the sun (the back side is transparent).
 3. Click "Lock Attitude" to force the sail to the commanded attitude. The sail should now be edge-on to the sun. [[images/Attitude90.png]]
